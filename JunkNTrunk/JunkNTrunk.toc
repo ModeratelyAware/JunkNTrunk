@@ -1,0 +1,23 @@
+## Interface: 16001
+## Title: Junk 'n' Trunk
+## IconTexture: Interface\AddOns\JunkNTrunk\Media\Icon.tga
+## Notes: Autoloot that leaves cheap items behind, and a session loot tracker (gold per hour). /jnt
+## Author: ModeratelyAware
+## Version: 0.9.1
+## OptionalDeps: Auctionator
+## SavedVariables: JunkNTrunkDB
+## SavedVariablesPerCharacter: JunkNTrunkCharDB
+
+Core.lua
+Actions.lua
+Prices.lua
+LootSafety.lua
+LootCasts.lua
+Ownership.lua
+Money.lua
+Compatibility.lua
+JunkNTrunk.lua
+Presentation.lua
+Commands.lua
+Window.lua
+Minimap.lua
